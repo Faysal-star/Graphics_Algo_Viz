@@ -1,0 +1,163 @@
+/* Graphics Algo Viz - Minimal Classic Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f5f5f0;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #2c3e50;
+    color: #fff;
+    border-bottom: 4px solid #34495e;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    font-style: italic;
+    opacity: 0.9;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Main Content */
+main {
+    padding: 40px 30px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Visualizations Section */
+.visualizations h2 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #2c3e50;
+}
+
+.viz-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* Visualization Card */
+.viz-card {
+    border: 2px solid #ddd;
+    padding: 25px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+.viz-card:hover {
+    border-color: #2c3e50;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    background: #fff;
+}
+
+.viz-card h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.viz-card p {
+    font-size: 0.9rem;
+    color: #666;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.5;
+}
+
+.viz-card .status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 15px;
+    background: #27ae60;
+    color: #fff;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: #fff;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.linkg{
+    color: #3498db;
+    text-decoration: none;
+}
+
+.linkg:hover {
+    text-decoration: underline;
+}
+
+.linkg:visited {
+    color: #3498db;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .viz-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 30px 20px;
+    }
+}

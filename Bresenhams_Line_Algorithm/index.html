@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bresenham's Line Algorithm - All 8 Octants</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bresenham's Line Algorithm</h1>
+            <p class="subtitle">Interactive Visualization for All 8 Octants</p>
+        </header>
+
+        <section class="controls">
+            <div class="input-group">
+                <label>
+                    Start Point: 
+                    <input type="number" id="x1" value="2" min="0" max="19"> ,
+                    <input type="number" id="y1" value="2" min="0" max="19">
+                </label>
+                <label>
+                    End Point: 
+                    <input type="number" id="x2" value="18" min="0" max="19"> ,
+                    <input type="number" id="y2" value="8" min="0" max="19">
+                </label>
+                <button id="drawBtn">Draw Line</button>
+            </div>
+
+            <div class="octant-presets">
+                <p><strong>Octant Presets:</strong></p>
+                <div class="preset-buttons">
+                    <button class="preset" data-octant="1">Octant 1</button>
+                    <button class="preset" data-octant="2">Octant 2</button>
+                    <button class="preset" data-octant="3">Octant 3</button>
+                    <button class="preset" data-octant="4">Octant 4</button>
+                    <button class="preset" data-octant="5">Octant 5</button>
+                    <button class="preset" data-octant="6">Octant 6</button>
+                    <button class="preset" data-octant="7">Octant 7</button>
+                    <button class="preset" data-octant="8">Octant 8</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="parameters-section">
+            <h3>Current Octant: <span id="octantNum">1</span></h3>
+            <p id="octantDesc">dx > 0, dy > 0, |dx| ≥ |dy|</p>
+            <div class="parameters">
+                <p><strong>Parameters:</strong></p>
+                <p>dx = <span id="dxVal">0</span>, dy = <span id="dyVal">0</span></p>
+                <p>p₀ = <span id="p0Val">0</span></p>
+                <p>Slope m = <span id="slopeVal">0</span></p>
+            </div>
+        </section>
+
+        <section class="octant-title">
+            <h3 id="octantTitle">Octant 1</h3>
+            <p class="slope-nature"><span id="slopeNature">Gentle Slope (0 ≤ m ≤ 1)</span> • <span id="primaryStep">Primary Step: x++</span></p>
+        </section>
+
+        <div class="main-content">
+            <section class="visualization">
+                <div class="canvas-container">
+                    <canvas id="gridCanvas" width="500" height="500"></canvas>
+                </div>
+                <div class="points-info">
+                    <p>Start Point: (<span id="startX">2</span>, <span id="startY">2</span>)</p>
+                    <p>End Point: (<span id="endX">18</span>, <span id="endY">8</span>)</p>
+                </div>
+                <!-- <div class="legend">
+                    <span class="legend-item"><span class="box pixel-color"></span> Bresenham Pixels</span>
+                    <span class="legend-item"><span class="box line-color"></span> Actual Line</span>
+                    <span class="legend-item"><span class="box start-color"></span> Start Point</span>
+                    <span class="legend-item"><span class="box end-color"></span> End Point</span>
+                </div> -->
+            </section>
+
+            <section class="calculation-table">
+                <!-- <h3>Step-by-Step Calculations</h3> -->
+                <div class="table-wrapper">
+                    <table id="calcTable">
+                        <thead>
+                            <tr>
+                                <th>k</th>
+                                <th>p<sub>k</sub></th>
+                                <th>(x<sub>k+1</sub>, y<sub>k+1</sub>)</th>
+                                <th>p<sub>k+1</sub></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <section class="algorithm-display">
+            <h3>Algorithm Used (Octant <span id="algoOctant">1</span>)</h3>
+            <pre id="algorithmCode"></pre>
+        </section>
+
+        <footer>
+            <p>Bresenham's Line Algorithm Visualization | Computer Graphics Assignment</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
