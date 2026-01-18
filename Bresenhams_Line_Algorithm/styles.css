@@ -339,6 +339,19 @@ footer {
     font-size: 0.85rem;
 }
 
+.linkg{
+    color: #3498db;
+    text-decoration: none;
+}
+
+.linkg:hover {
+    text-decoration: underline;
+}
+
+.linkg:visited {
+    color: #3498db;
+}
+
 /* Print Styles */
 @media print {
     body {
